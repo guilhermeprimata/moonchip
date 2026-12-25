@@ -1,0 +1,6 @@
+{
+  "what": "8-Bit & 16-Bit Chiptune groovebox firmware for M-VAVE FM-1 (FM-1_708) with 4 tracks (LFSR Chip Drums, 4-Bit Tri/PWM Bass, Fast 60Hz Pulse Arp, SID/FM Chip Lead), 72 presets, 27-key CHOP, and 16-bar Arcade Auto-Mix.",
+  "kinds": ["synth", "chiptune", "groovebox"],
+  "play": "https://audiotech.projetoprimata.com/moonchip/",
+  "verify": "hub-7656c444"
+}

@@ -6,5 +6,7 @@
     "groovebox"
   ],
   "play": "https://audiotech.projetoprimata.com/moonchip/",
-  "verify": "hub-192d747e"
+  "verify": "hub-192d747e",
+  "image": "docs/card.png",
+  "color": "#77FF44"
 }
